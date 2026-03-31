@@ -1,4 +1,5 @@
 import "./Project.css";
+import { certificates } from "./certificates";
 
 import img1 from "../../assets/images/Cleveroad.jpg";
 import img2 from "../../assets/images/Capture d'écran 2025-10-22 182207.png";
@@ -54,7 +55,7 @@ const projects = [
 export default function Project() {
 
   return (
-
+    <>
     <section className="project reveal" id="project">
 
       <div className="title">
@@ -67,7 +68,7 @@ export default function Project() {
 
           <div className="project-card" key={index}>
 
-            <img src={project.img} alt={project.title} />
+            <img src={project.img} alt={project.title} loading="lazy" decoding="async" />
 
             <h3>{project.title}</h3>
 
@@ -99,6 +100,30 @@ export default function Project() {
 
     </section>
 
+    <section className="project certificates" id="certificates" aria-label="Certificates carousel">
+      <div className="title">
+        <h2>Certificates</h2>
+      </div>
+      <div className="certificates-marquee">
+        <div className="certificates-track">
+          {[...certificates, ...certificates].map((item, index) => (
+            <a
+              className="certificate-card"
+              key={index}
+              href={item.file}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`${item.title} from ${item.issuer}, ${item.year}`}
+            >
+              <div className="certificate-thumb">
+                <img src={item.preview} alt={`${item.title} preview`} loading="lazy" decoding="async" />
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+    </>
   );
 
 }

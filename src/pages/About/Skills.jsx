@@ -53,8 +53,8 @@ return(
 <div className="skills-slider">
 <div className="skills-track">
 
-  {[...skills, ...skills].map(({ id, Icon, label }, index) => (
-    <Icon key={`${id}-${index}`} title={label} aria-label={label} />
+  {[...skills, ...skills].map((skill, index) => (
+    <skill.Icon key={`${skill.id}-${index}`} title={skill.label} aria-label={skill.label} />
   ))}
 
 </div>

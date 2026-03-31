@@ -1,0 +1,42 @@
+{
+  "name": "context-mode",
+  "version": "0.0.1",
+  "description": "[TODO: add plugin description]",
+  "author": {
+    "name": "[TODO: author name]",
+    "email": "[TODO: email]",
+    "url": "[TODO: url]"
+  },
+  "homepage": "[TODO: homepage]",
+  "repository": "[TODO: repository]",
+  "license": "MIT",
+  "keywords": ["context", "mode"],
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "mcpServers": "./.mcp.json",
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "Context Mode",
+    "shortDescription": "[TODO: short description]",
+    "longDescription": "[TODO: long description]",
+    "developerName": "[TODO: developer]",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "[TODO: website]",
+    "privacyPolicyURL": "[TODO: privacy URL]",
+    "termsOfServiceURL": "[TODO: terms URL]",
+    "defaultPrompt": [
+      "Explain how to use Context Mode.",
+      "List key features of Context Mode.",
+      "Describe a workflow using Context Mode."
+    ],
+    "brandColor": "#3B82F6",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": [
+      "./assets/screenshot1.png",
+      "./assets/screenshot2.png",
+      "./assets/screenshot3.png"
+    ]
+  }
+}

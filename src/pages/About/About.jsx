@@ -16,7 +16,7 @@ function About() {
       <div className="content">
 
         <div
-          className="photo-card"
+          className="photo-card shared-photo"
           onClick={() => setFlip(!flip)}
         >
 

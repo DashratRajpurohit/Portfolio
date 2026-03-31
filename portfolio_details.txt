@@ -1,0 +1,93 @@
+PORTFOLIO DETAILS FOR DASHRAT RAJPUROHIT
+=========================================
+
+PERSONAL INFORMATION:
+-------------------
+Name: Dashrat Rajpurohit
+Title: Full Stack Developer (MERN Specialist)
+Education: Pursuing Computer Science Engineering @Swaminarayanan University (also mentioned as CodingGita in About section)
+Location: Jodhpur, Rajasthan, India
+Email: dashratsingh5588@gmail.com
+Phone: +91 8114496781
+
+PROFESSIONAL SUMMARY:
+--------------------
+I am a Computer Science Engineering student with a deep-seated passion for bridging the gap between design and development. My approach is rooted in understanding systems from the ground up, allowing me to solve technical problems without guesswork. Specializing in JavaScript, C++, and Figma, I focus on creating responsive, user-centric interfaces that are as functional as they are visually compelling. Beyond the screen, my strategic thinking is fueled by competitive gaming and football, which translate into fast decision-making and a collaborative mindset in high-pressure environments.
+
+TECHNICAL SKILLS:
+----------------
+Languages: C, C++, HTML5, CSS3, JavaScript
+Frontend: React, Bootstrap, Tailwind CSS
+Backend: Node.js, Express, PHP, MySql
+Database: MongoDB
+Tools: Git, GitHub, GitLab, Figma, Canva, SketchUp
+Platforms: Netlify, Vercel, Render, AWS
+Other: API Integration, GSAP (for animations), DevOps, Agile & Scrum, UI/UX Foundations, Design Systems, Cloud Fundamentals
+
+PROJECTS:
+---------
+1. E-Commerce Website
+   - Description: Modern online store with product filtering, cart, and payment system.
+   - Skills: HTML, CSS, JavaScript
+
+2. Portfolio Website
+   - Description: Personal portfolio to showcase my design and coding projects.
+   - Skills: HTML, CSS, Bootstrap
+
+3. Weather App
+   - Description: Responsive app showing real-time weather data using API integration.
+   - Skills: HTML, CSS, API
+
+4. Blog Website
+   - Description: Clean and simple blogging platform with markdown support.
+   - Skills: HTML, Tailwind, JavaScript
+
+5. Game Landing Page
+   - Description: Landing page for a game with animations and parallax effects.
+   - Skills: HTML, CSS, GSAP
+
+6. Task Manager
+   - Description: Task tracking web app with CRUD features and clean UI.
+   - Skills: HTML, CSS, JS
+
+CERTIFICATIONS:
+---------------
+1. Full-Stack Web Dev - ABC Institute (2025)
+2. DSA in C++ - XYZ Academy (2025)
+3. React Advanced - Udemy (2026)
+4. MongoDB Basics - MongoDB (2026)
+5. UI/UX Foundations - Coursera (2025)
+6. Backend Node.js - CodingGita (2026)
+7. Design Systems - Figma (2026)
+8. Cloud Fundamentals - AWS (2026)
+9. DevOps Intro - Linux Foundation (2026)
+10. Agile & Scrum - Scrum Org (2026)
+
+SERVICES OFFERED:
+-----------------
+1. Frontend Development
+   - Building modern and interactive websites using React, HTML, CSS, JavaScript, Node.Js, Php, MySql and Next.js
+
+2. UI Design
+   - Creating clean and modern user interfaces with focus on design and usability
+
+3. Web Applications
+   - Building modern web applications with dynamic features and smooth performance
+
+SOCIAL MEDIA & ONLINE PRESENCE:
+------------------------------
+GitHub: https://github.com/DashratRajpurohit
+LinkedIn: https://www.linkedin.com/in/dashrat-rajpurohit/
+Instagram: https://www.instagram.com/dashrat_singh_rajpurohit/?hl=en
+X (Twitter): https://x.com/Dashrat_Singh_
+LeetCode: https://leetcode.com/u/Dashrat-Rajpurohit/
+
+ADDITIONAL NOTES:
+----------------
+- Portfolio website built with React (Vite)
+- Features smooth scrolling header effects
+- Includes animated skill icons showcase
+- Responsive design for all device types
+- Contact form for direct communication
+- Projects showcase with live demos and GitHub links
+- Certificate carousel for professional credentials
