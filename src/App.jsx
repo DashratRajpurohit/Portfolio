@@ -7,6 +7,8 @@ import Services from "./pages/Services/Services"
 import Contact from "./pages/Contact/Contact"
 import Footer from "./pages/Footer/Footer"
 
+import { Routes, Route } from "react-router-dom"
+
 function App() {
   return (
     <>

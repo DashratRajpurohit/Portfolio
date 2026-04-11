@@ -4,7 +4,7 @@ import { FaCode, FaPalette, FaLaptopCode } from "react-icons/fa";
 function Services(){
 
   return(
-    <div className="services" id="serv">
+    <section className="services" id="serv">
 
       <div className="title">
         <h2>Services</h2>
@@ -32,7 +32,7 @@ function Services(){
 
       </div>
 
-    </div>
+    </section>
   )
 
 }

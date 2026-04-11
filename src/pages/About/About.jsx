@@ -7,7 +7,7 @@ function About() {
   const [flip, setFlip] = useState(false);
 
   return (
-    <div className="about" id="about">
+    <section className="about" id="about">
 
       <div className="title">
         <h2>About Me</h2>
@@ -58,7 +58,7 @@ function About() {
 
       <Skills />
 
-    </div>
+    </section>
   );
 }
 

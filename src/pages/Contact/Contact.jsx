@@ -4,7 +4,7 @@ import { FaEnvelope, FaPhone, FaMapMarkerAlt } from "react-icons/fa";
 function Contact() {
 
   return (
-    <div className="contact" id="contact">
+    <section className="contact" id="contact">
 
       <div className="title">
         <h2>Contact Me</h2>
@@ -19,50 +19,56 @@ function Contact() {
           <h3>Get In Touch</h3>
 
           <p>
-            If you want to work together or have any question,
+            If you want to work together or have any questions,
             feel free to contact me.
           </p>
 
           <div className="info-item">
-            <FaEnvelope className="contact-icon"/>
-            <span>dashratsingh5588@gmail.com</span>
+            <FaEnvelope className="contact-icon" aria-hidden="true"/>
+            <span aria-label="Email">dashratsingh5588@gmail.com</span>
           </div>
 
           <div className="info-item">
-            <FaPhone className="contact-icon"/>
-            <span>+91 8114496781</span>
+            <FaPhone className="contact-icon" aria-hidden="true"/>
+            <span aria-label="Phone Number">+91 8114496781</span>
           </div>
 
           <div className="info-item">
-            <FaMapMarkerAlt className="contact-icon"/>
-            <span>Jodhpur, Rajasthan, India</span>
+            <FaMapMarkerAlt className="contact-icon" aria-hidden="true"/>
+            <span aria-label="Location">Jodhpur, Rajasthan, India</span>
           </div>
 
         </div>
 
         {/* RIGHT FORM */}
 
-        <form className="contact-form">
+        <form className="contact-form" aria-label="Contact form">
 
           <input
             type="text"
             placeholder="Your Name"
+            name="name"
+            aria-label="Your Name"
             required
           />
 
           <input
             type="email"
             placeholder="Your Email"
+            name="email"
+            aria-label="Your Email"
             required
           />
 
           <textarea
             placeholder="Your Message"
+            name="message"
+            aria-label="Your Message"
             rows="6"
             required
           ></textarea>
 
-          <button type="submit">
+          <button type="submit" aria-label="Send Message button">
             Send Message
           </button>
 
@@ -70,7 +76,7 @@ function Contact() {
 
       </div>
 
-    </div>
+    </section>
   );
 
 }
