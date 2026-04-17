@@ -1,7 +1,14 @@
 import { useEffect } from "react"
+import { useNavigate } from "react-router-dom"
+import { FaGithub, FaInstagram, FaLinkedin, FaYoutube } from "react-icons/fa"
+import { FaXTwitter } from "react-icons/fa6"
+import { SiLeetcode } from "react-icons/si"
+import { Helmet } from "react-helmet"
 import "./Hero.css"
 
 export default function Hero() {
+  const navigate = useNavigate();
+
   useEffect(() => {
     const aboutSection = document.getElementById("about")
     if (!aboutSection) return
@@ -24,8 +31,41 @@ export default function Hero() {
     return () => observer.disconnect()
   }, [])
 
+  const scrollToSection = (id) => {
+    const element = document.getElementById(id)
+    if (element) {
+        const offset = 100
+        const bodyRect = document.body.getBoundingClientRect().top
+        const elementRect = element.getBoundingClientRect().top
+        const elementPosition = elementRect - bodyRect
+        const offsetPosition = elementPosition - offset
+
+        window.scrollTo({
+            top: offsetPosition,
+            behavior: "smooth"
+        })
+    }
+  }
+
+  const openLink = (url) => {
+    window.open(url, "_blank");
+  }
+
+  const socialLinks = [
+    { icon: <FaGithub />, url: "https://github.com/DashratRajpurohit", label: "GitHub" },
+    { icon: <FaLinkedin />, url: "https://www.linkedin.com/in/dashrat-rajpurohit/", label: "LinkedIn" },
+    { icon: <FaYoutube />, url: "https://youtube.com/@dashrat", label: "YouTube" },
+    { icon: <FaXTwitter />, url: "https://x.com/Dashrat_Singh_", label: "X" },
+    { icon: <SiLeetcode />, url: "https://leetcode.com/u/Dashrat-Rajpurohit/", label: "LeetCode" },
+    { icon: <FaInstagram />, url: "https://instagram.com/dashrat_singh_rajpurohit", label: "Instagram" }
+  ]
+
   return (
     <section className="hero" id="hero">
+      <Helmet>
+        <title>Dashrat Rajpurohit | Full Stack MERN Developer & UI/UX Designer</title>
+        <meta name="description" content="Official portfolio of Dashrat Rajpurohit. Full-stack engineer & design-led builder specializing in MERN stack, React, and modern UI architectures. Based in Jodhpur, Rajasthan." />
+      </Helmet>
       <div className="hero-bg" aria-hidden="true">
         <span className="orb orb-one" />
         <span className="orb orb-two" />
@@ -34,7 +74,7 @@ export default function Hero() {
 
       <div className="hero-container">
         <div className="hero-text">
-          <div className="hero-pill">Jodhpur, Rajasthan · Open for remote internships</div>
+          <div className="hero-pill">Jodhpur, Rajasthan · CSE Engineer</div>
           <p className="hero-kicker">Full-stack engineer & design-led builder</p>
           <h1>Dashrat Rajpurohit</h1>
           <p className="hero-lede">
@@ -50,27 +90,25 @@ export default function Hero() {
           </div>
 
           <div className="hero-actions">
-            <a className="hero-btn primary" href="#contact">
+            <button onClick={() => navigate("/contact")} className="hero-btn primary">
               Contact Me
-            </a>
-            <a className="hero-btn ghost" href="#project">
-              View Projects
-            </a>
+            </button>
+            <button onClick={() => window.open("https://docs.google.com/document/d/1n_VJtY41iVg0hZK60_XBc1XW9PrjaQq8qRlgfHb-KrE/edit?usp=sharing", "_blank")} className="hero-btn ghost">
+              View Resume
+            </button>
           </div>
 
-          <div className="hero-metrics" aria-label="Career highlights">
-            <div className="metric">
-              <strong>12+</strong>
-              <span>Projects shipped</span>
-            </div>
-            <div className="metric">
-              <strong>06</strong>
-              <span>Certifications</span>
-            </div>
-            <div className="metric">
-              <strong>03</strong>
-              <span>Hackathons</span>
-            </div>
+          <div className="hero-socials">
+            {socialLinks.map((social, index) => (
+              <button 
+                key={index}
+                onClick={() => openLink(social.url)}
+                className="social-icon-btn"
+                aria-label={social.label}
+              >
+                {social.icon}
+              </button>
+            ))}
           </div>
         </div>
 
@@ -78,7 +116,7 @@ export default function Hero() {
           <div className="hero-photo shared-photo">
             <img
               src="https://res.cloudinary.com/dyp6zbyjd/image/upload/v1773767557/WhatsApp_Image_2025-11-16_at_10.40.09_b162367d-Photoroom_pmy4ii.png"
-              alt="Dashrat Rajpurohit portrait"
+              alt="Dashrat Rajpurohit - Full Stack Developer and UI/UX Designer Portrait"
               loading="eager"
               decoding="async"
             />

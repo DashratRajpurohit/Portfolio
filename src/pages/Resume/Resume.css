@@ -1,0 +1,149 @@
+.resume {
+  padding: 100px 10%;
+  background: var(--second-bg-color);
+  text-align: center;
+}
+
+.resume-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.resume-card {
+  background: var(--panel);
+  padding: 50px;
+  border-radius: 32px;
+  border: 1px solid var(--border);
+  max-width: 550px;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: var(--shadow);
+}
+
+.resume-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--text-primary);
+}
+
+.pdf-icon {
+  font-size: 4.5rem;
+  color: var(--text-primary);
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.resume-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.resume-card p {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.resume-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 35px;
+  background: var(--text-primary);
+  color: #fff;
+  border-radius: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Modal Styles */
+.resume-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 2.5vw;
+}
+
+.modal-content {
+  background: #fff;
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #eee;
+}
+
+.modal-header h3 {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.close-btn {
+  background: rgba(0, 0, 0, 0.05);
+  border: none;
+  color: var(--text-primary);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.close-btn:hover {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+.modal-body {
+  padding: 0;
+  height: 80vh;
+}
+
+.modal-body iframe {
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .resume {
+    padding: 70px 5%;
+  }
+}

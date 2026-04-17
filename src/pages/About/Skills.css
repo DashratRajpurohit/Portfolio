@@ -1,53 +1,187 @@
-.skills{
-    margin-top:90px;
-    text-align:center;
+.skills-section {
+    padding: 80px 0;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-.skills h3{
-    color:var(--text-primary);
-    font-size:28px;
-    margin-bottom:28px;
+.skills-container {
+    padding: 0 20px;
 }
 
-/* container */
-
-.skills-slider{
-    width:100%;
-    overflow:hidden;
+.skills-header {
+    text-align: center;
+    margin-bottom: 60px;
 }
 
-/* icons */
-
-.skills-track{
-    display:flex;
-    align-items:center;
-    gap:70px;
-    font-size:55px;
-    color:var(--text-muted);
-    width:max-content;
-    animation:scrollSkills 20s linear infinite;
+.skills-header h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 15px;
 }
 
-
-
-.skills-track svg{
-    transition:0.3s;
+.skills-header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
 }
 
-.skills-track svg:hover{
-    transform:scale(1.15);
-    color:var(--accent);
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
 }
 
+.skills-group-card {
+    background: var(--panel);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border);
+    padding: 32px;
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-@keyframes scrollSkills{
+.skills-group-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
 
-    0%{
-        transform:translateX(0);
+.skills-group-card h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+.skills-list-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-item-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    border-radius: 14px;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+    cursor: default;
+}
+
+.skill-item-card:hover {
+    border-color: var(--border);
+    transform: scale(1.05);
+    background-color: #fff !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.skill-icon {
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+}
+
+.skill-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Icon Colors */
+.icon-react { color: #61DAFB; }
+.icon-js { color: #F7DF1E; }
+.icon-ts { color: #3178C6; }
+.icon-html { color: #E34F26; }
+.icon-css { color: #1572B6; }
+.icon-tailwind { color: #06B6D4; }
+.icon-cpp { color: #00599C; }
+.icon-node { color: #339933; }
+.icon-mongo { color: #47A248; }
+.icon-supabase { color: #3ECF8E; }
+.icon-api { color: #718096; }
+.icon-ai { color: #4285F4; }
+.icon-git { color: #F05032; }
+.icon-figma { color: #F24E1E; }
+.icon-postman { color: #FF6C37; }
+
+/* Learning Banner */
+.learning-banner {
+    background: var(--text-primary);
+    border-radius: 24px;
+    padding: 40px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.learning-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.learning-text h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.learning-text p {
+    color: rgba(255,255,255,0.7);
+}
+
+.learning-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.learning-item {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(5px);
+    padding: 15px 25px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.l-icon { font-size: 2rem; }
+.l-name { font-size: 0.8rem; font-weight: 600; }
+
+@media (max-width: 768px) {
+    .learning-content {
+        flex-direction: column;
+        text-align: center;
     }
-
-    100%{
-        transform:translateX(-50%);
+    
+    .skills-grid {
+        grid-template-columns: 1fr;
     }
-
+    
+    .learning-icons {
+        width: 100%;
+        justify-content: center;
+    }
 }

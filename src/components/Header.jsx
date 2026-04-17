@@ -1,12 +1,13 @@
 import "./Header.css"
 import { useState, useEffect } from "react"
-import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa"
-import { FaXTwitter } from "react-icons/fa6"
-import { SiLeetcode } from "react-icons/si"
+import { useNavigate, useLocation } from "react-router-dom"
+import { FaBars, FaTimes } from "react-icons/fa"
 
 function Header() {
-
     const [scrolled, setScrolled] = useState(false)
+    const [isOpen, setIsOpen] = useState(false)
+    const navigate = useNavigate()
+    const location = useLocation()
 
     useEffect(() => {
         const handleScroll = () => {
@@ -16,78 +17,47 @@ function Header() {
                 setScrolled(false)
             }
         }
-
         window.addEventListener("scroll", handleScroll)
-
         return () => window.removeEventListener("scroll", handleScroll)
     }, [])
 
+    const navItems = [
+        { label: "Home", path: "/", id: "hero" },
+        { label: "About", path: "/about", id: "about" },
+        { label: "Projects", path: "/projects", id: "project" },
+        { label: "Events", path: "/events", id: "hackathon" },
+        { label: "Awards", path: "/awards", id: "achievements" },
+        { label: "Journey", path: "/journey", id: "journey" },
+        { label: "Contact", path: "/contact", id: "contact" }
+    ]
+
+    const handleNav = (item) => {
+        setIsOpen(false)
+        navigate(item.path)
+    }
+
     return (
-        <header className={scrolled ? "header scroll" : "header"}>
-            <div className="logo">
+        <header className={`${scrolled ? "header scroll" : "header"} ${isOpen ? "open" : ""}`}>
+            <div className="logo" onClick={() => navigate("/")} style={{ cursor: "pointer" }}>
                 <h1><span>D</span>ashrat</h1>
             </div>
 
-            <ul className="links">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#project">Project</a></li>
-                <li><a href="#certificates">Certificates</a></li>
-                <li><a href="#serv">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <button className="menu-toggle" onClick={() => setIsOpen(!isOpen)} aria-label="Toggle Menu">
+                {isOpen ? <FaTimes /> : <FaBars />}
+            </button>
 
-            <ul className="icons">
-                <li>
-                    <a
-                        href="https://github.com/DashratRajpurohit"
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label="GitHub"
-                    >
-                        <FaGithub />
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="https://www.linkedin.com/in/dashrat-rajpurohit/"
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label="LinkedIn"
-                    >
-                        <FaLinkedin />
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="https://www.instagram.com/dashrat_singh_rajpurohit/?hl=en"
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label="Instagram"
-                    >
-                        <FaInstagram />
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="https://x.com/Dashrat_Singh_"
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label="X"
-                    >
-                        <FaXTwitter />
-                    </a>
-                </li>
-                <li>
-                    <a
-                        href="https://leetcode.com/u/Dashrat-Rajpurohit/"
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label="LeetCode"
-                    >
-                        <SiLeetcode />
-                    </a>
-                </li>
+            <ul className={`links ${isOpen ? "active" : ""}`}>
+                {navItems.map((item) => (
+                    <li key={item.id}>
+                        <button 
+                            className="nav-btn" 
+                            onClick={() => handleNav(item)}
+                            aria-label={`Scroll to ${item.label} section`}
+                        >
+                            {item.label}
+                        </button>
+                    </li>
+                ))}
             </ul>
         </header>
     )

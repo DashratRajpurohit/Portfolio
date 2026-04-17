@@ -6,8 +6,6 @@
     border-top:1px solid var(--border);
 }
 
-/* layout */
-
 .footer-container{
     max-width:1200px;
     margin:auto;
@@ -17,22 +15,32 @@
     padding:0 20px;
 }
 
-/* icons */
-
 .social-icons{
     display:flex;
     gap:20px;
 }
 
-.social-icons a{
-    font-size:22px;
-    color:var(--text-muted);
-    transition:0.3s;
+.footer-social-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: var(--text-muted);
+    transition: 0.3s;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 0;
 }
 
-/* hover animation */
+.footer-social-btn:hover {
+    transform: translateY(-4px) scale(1.2);
+    color: var(--accent);
+}
 
-.social-icons a:hover{
-    transform:translateY(-4px) scale(1.2);
-    color:var(--accent);
+@media (max-width: 600px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
 }
